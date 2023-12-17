@@ -1,4 +1,3 @@
-# Config Options
 An interactive configurator is available at https://zapsnh.github.io/zcpt-configurator/. To apply the settings, place the exported `user.js` file in your profile folder/directory (`Profiles` > `XXXXXXXX.profile`), launch Firefox, and then delete it afterwards.
 
 For the WebExtension version, the configurator is can be found in the extension's option page. The settings apply after you click `Apply`.
