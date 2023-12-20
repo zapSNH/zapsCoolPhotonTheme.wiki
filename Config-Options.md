@@ -33,14 +33,6 @@ For themes where the tab color and navbar color are different (and for people wh
 | `uc.theme.tab-color-same-as-navbar` | Tab color takes the navbar color <br><br> Top: Theme in Proton <br> Bottom: Theme with config | ![Navbar Color](https://github.com/zapSNH/zapsCoolPhotonTheme/assets/134786889/10fdd8a3-895a-4c25-b485-9df1f22d62b4) |
 | `uc.theme.navbar-color-same-as-tab` | Navbar color takes the tab color <br><br> Top: Theme in Proton <br> Bottom: Theme with config | ![Tab Color](https://github.com/zapSNH/zapsCoolPhotonTheme/assets/134786889/ceee4529-ca7a-48df-83d9-7ce11e7ded92) |
 
-## Tab title text color
-If the tab title text color is unreadable with your accent color, go to `about:config` and create:
-| Config Name | Result | Image |
-|-|:-:|:-:|
-| _none_ | Default color | ![whiteonlight](https://github.com/zapSNH/zapsCoolPhotonTheme/assets/134786889/4fb2df18-8701-45fc-954e-7de875888f91) |
-| `uc.titlebar-accent.darktext` | Dark tab title color | ![blackonlight](https://github.com/zapSNH/zapsCoolPhotonTheme/assets/134786889/25c46b14-fb64-4e41-814a-c32a036bf747) |
-| `uc.titlebar-accent.lighttext` | Light tab title color | ![lightondark](https://github.com/zapSNH/zapsCoolPhotonTheme/assets/134786889/88f1fb0e-8f77-43d7-bd51-b62958096257) |
-
 ## Sidebery
 There is basic support for [Sidebery](https://github.com/mbnuqw/sidebery). You can turn it on with:
 | Config Name | Result | Image |
