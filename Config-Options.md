@@ -4,7 +4,6 @@ For the WebExtension version, the configurator is can be found in the extension'
 
 ## Context menus
 In `about:config`, if you want native (Windows) context menus, you can create:
-**Note: These context menus have not been tested on platforms other than Windows**
 | Config Name | Result | Image |
 |-|:-:|:----:|
 | `uc.contextmenu.win-10` | Windows 10 styled menu | ![image](https://github.com/zapSNH/zapsCoolPhotonTheme/assets/134786889/e4720c5f-ce0c-4178-9b5c-dc60844a265d) |
