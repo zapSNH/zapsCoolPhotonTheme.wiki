@@ -82,15 +82,3 @@ In `about:config`, you can enable HTML Form stylin with:
 
 #### Notes:
 - May break HTML Form styling on websites.
-
-## Tab separators (Firefox ESR)
-Sometimes the tab separators go missing. If you want them to show up always then find and remove these lines from `tabs-and-urlbar.css`
-
-```css
-.tabbrowser-tab:has(+ .tabbrowser-tab[selected="true"]:not([hidden])) 
-.tab-stack::before, :root #firefox-view-button[open] + #tabbrowser-tabs arrowscrollbox > :first-child:not([selected="true"]) .tab-stack::after {
-	border-right-color: transparent !important;
-}
-```
-
-This will result in a separator before the selected tab, so if you don't want that look and are fine with separators sometimes going missing, then don't remove it.
