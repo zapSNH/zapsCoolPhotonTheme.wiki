@@ -85,8 +85,7 @@ In `about:config`, you can revert the all tabs button behavior with:
 
 | Config Name | Result | Image |
 |-|:-:|:-:|
-| `uc.revert-all-tabs-behavior` | Only show the all tabs button when the tab bar is overflowing just like pre-Photon/early-Proton | 
-![uc revert-all-tabs-behavior](https://github.com/zapSNH/zapsCoolPhotonTheme/assets/134786889/b138f17c-ff00-42aa-a207-ac1eb3c31efa) |
+| `uc.revert-all-tabs-behavior` | Only show the all tabs button when the tab bar is overflowing just like pre-Photon/early-Proton | ![uc revert-all-tabs-behavior](https://github.com/zapSNH/zapsCoolPhotonTheme/assets/134786889/b138f17c-ff00-42aa-a207-ac1eb3c31efa) |
 
 #### Notes:
 - May break HTML Form styling on websites.
