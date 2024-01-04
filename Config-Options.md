@@ -73,11 +73,20 @@ In `about:config`, you can turn on full width tabs with:
 | `uc.full-width-tabs` | Full width tabs<br>Can be coupled with `uc.bottom-tabs` if you want the 🤮Safari🤮 look.| ![image](https://github.com/zapSNH/zapsCoolPhotonTheme/assets/134786889/6c965793-afb3-488e-b3b3-c6ef46905a71) |
 
 ## Styled HTML Forms
-In `about:config`, you can enable HTML Form stylin with:
+In `about:config`, you can enable HTML Form styling with:
 
 | Config Name | Result | Image |
 |-|:-:|:-:|
 | `uc.style-forms` | HTML Form styling | ![uc style-forms](https://github.com/zapSNH/zapsCoolPhotonTheme/assets/134786889/9a525e46-e61b-4cdc-8cf0-2852b537f498) |
+
+
+## Styled HTML Forms
+In `about:config`, you can revert the all tabs button behavior with:
+
+| Config Name | Result | Image |
+|-|:-:|:-:|
+| `uc.revert-all-tabs-behavior` | Only show the all tabs button when the tab bar is overflowing just like pre-Photon/early-Proton | 
+![uc revert-all-tabs-behavior](https://github.com/zapSNH/zapsCoolPhotonTheme/assets/134786889/b138f17c-ff00-42aa-a207-ac1eb3c31efa) |
 
 #### Notes:
 - May break HTML Form styling on websites.
