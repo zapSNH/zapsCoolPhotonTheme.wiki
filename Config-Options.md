@@ -38,7 +38,7 @@ There is basic support for [Sidebery](https://github.com/mbnuqw/sidebery). You c
 |-|:-:|:-:|
 | `uc.sidebery` | Vertical Tabs | ![image](https://github.com/zapSNH/zapsCoolPhotonTheme/assets/134786889/e3514bd2-13d5-4eca-aee6-9415c0f8a97a) |
 
-#### Notes:
+#### Notes
 - You will need to insert [this](https://gist.github.com/zapSNH/1ad90c69ca59dc7139d9e0454d52728f) into Sidebery's style editor.
 - To be able to switch between vertical tabs mode and normal mode, turn on `Add preface to the browser window's title if Sidebery sidebar is active` and set the preface value to `[VT] ` (incl. space at the end).
 - Using `uc.reduced-megabar` or `uc.no-megabar` is recommended.
@@ -53,7 +53,7 @@ In `about:config`, you can turn on bottom tabs with:
 | `uc.bottom-tabs` | Bottom Tabs | ![bottombook](https://github.com/zapSNH/zapsCoolPhotonTheme/assets/134786889/6071b70b-2ca0-4d10-89a5-c532f24f189c) |
 | `uc.bottom-tabs.bookmark-on-top` | Bottom Tabs with bookmarks on top | ![topbook](https://github.com/zapSNH/zapsCoolPhotonTheme/assets/134786889/f1f72e70-c736-4ad6-a6f9-9c9b3177187c) |
 
-#### Notes:
+#### Notes
 - Using `uc.reduced-megabar` or `uc.no-megabar` is recommended.
 
 ## New Tab Background
@@ -62,7 +62,7 @@ In `about:config`, you can turn on a new tab background with:
 |-|:-:|:-:|
 | `uc.newtab.background` | New tab background | ![image](https://github.com/zapSNH/zapsCoolPhotonTheme/assets/134786889/1bbda37a-2577-4592-aac7-e8848cb1a30d) |
 
-#### Notes:
+#### Notes
 - Replace `background.png` in `resources` with your own PNG image.
 
 ## Full Width Tabs
@@ -87,5 +87,5 @@ In `about:config`, you can revert the all tabs button behavior with:
 |-|:-:|:-:|
 | `uc.revert-all-tabs-behavior` | Only show the all tabs button when the tab bar is overflowing just like pre-Photon/early-Proton | ![uc revert-all-tabs-behavior](https://github.com/zapSNH/zapsCoolPhotonTheme/assets/134786889/b138f17c-ff00-42aa-a207-ac1eb3c31efa) |
 
-#### Notes:
+#### Notes
 - May break HTML Form styling on websites.
