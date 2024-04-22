@@ -88,3 +88,10 @@ In `about:config`, you can revert the all tabs button behavior with:
 | Config Name | Result | Image |
 |-|:-:|:-:|
 | `uc.revert-all-tabs-behavior` | Only show the all tabs button when the tab bar is overflowing just like pre-Photon/early-Proton | ![uc revert-all-tabs-behavior](https://github.com/zapSNH/zapsCoolPhotonTheme/assets/134786889/b138f17c-ff00-42aa-a207-ac1eb3c31efa) |
+
+## Always show tab close button
+In `about:config`, you can always show the tab close button with:
+
+| Config Name | Result | Image |
+|-|:-:|:-:|
+| `uc.always-show-close-button` | Always show the tab close button even when the tabs are small. | ![image](https://github.com/zapSNH/zapsCoolPhotonTheme/assets/134786889/36c28d31-939a-49b4-9bcc-3adc5f2277c5) |
