@@ -14,6 +14,9 @@ As of 2024-04-26, Firefox 127
 ### App Menu (Firefox 127+)
 ![appmenu](https://github.com/zapSNH/zapsCoolPhotonTheme/assets/134786889/641a34ff-b2b3-49d2-ad00-00c641608ed9)
 
+### Context Menu
+![ctxmenu](https://github.com/zapSNH/zapsCoolPhotonTheme/assets/134786889/6767801e-0763-485d-97f3-0c5a517c8354)
+
 ### Library
 ![library](https://github.com/zapSNH/zapsCoolPhotonTheme/assets/134786889/cc627595-56c3-4106-acd9-fcdb7b476431)
 
@@ -29,6 +32,17 @@ As of 2024-04-26, Firefox 127
 ### Firefox View
 ![fxview](https://github.com/zapSNH/zapsCoolPhotonTheme/assets/134786889/558688e3-0fcb-4f5d-ae3e-0cafde521bbd)
 
+### Picture-in-Picture
+![pip](https://github.com/zapSNH/zapsCoolPhotonTheme/assets/134786889/c0898a1a-ad75-4969-8dda-94cb510c38dc)
+
+### PDF Viewer
+![pdf](https://github.com/zapSNH/zapsCoolPhotonTheme/assets/134786889/e6bb88ee-e73d-48bb-ad21-1a41d96a2c1a)
+
+### Sidebar
+![sidebar](https://github.com/zapSNH/zapsCoolPhotonTheme/assets/134786889/5018d081-04a2-47a3-9ba9-1cceef74f698)
+
+### Webextension Options
+![webextpoptions](https://github.com/zapSNH/zapsCoolPhotonTheme/assets/134786889/369b69b2-6d8b-44d7-8962-10a1c59ddf44)
 
 
 
