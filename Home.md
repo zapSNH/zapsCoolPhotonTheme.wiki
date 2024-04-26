@@ -1,4 +1,6 @@
 Welcome to the zapsCoolPhotonTheme wiki!
+
+There is something here, please wait for it to load... :)
 ```stl
 solid 
 facet normal 0.96938896 0.15778947 -0.18811579
