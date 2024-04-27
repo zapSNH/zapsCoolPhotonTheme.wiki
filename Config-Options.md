@@ -63,7 +63,7 @@ In `about:config`, you can turn on a new tab background with:
 | `uc.newtab.background` | New tab background | ![image](https://github.com/zapSNH/zapsCoolPhotonTheme/assets/134786889/1bbda37a-2577-4592-aac7-e8848cb1a30d) |
 
 #### Notes
-- Replace `background.png` in `resources` with your own PNG image.
+- Add `background.png` in the `resources` folder with your own PNG image.
 
 ## Full Width Tabs
 In `about:config`, you can turn on full width tabs with:
