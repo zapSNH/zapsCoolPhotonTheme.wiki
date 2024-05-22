@@ -63,6 +63,7 @@ In `about:config`, you can turn on a new tab background with:
 | `uc.newtab.background` | New tab background | ![image](https://github.com/zapSNH/zapsCoolPhotonTheme/assets/134786889/1bbda37a-2577-4592-aac7-e8848cb1a30d) |
 
 #### Notes
+- For Firefox 127 (nightly) and above, you can also enable this pref without an image in the `chrome/resources` folder alongside a new tab wallpaper.
 - Add `background.png` in the `resources` folder with your own PNG image.
 
 ## Full Width Tabs
