@@ -2,6 +2,9 @@ An interactive configurator is available at https://zapsnh.github.io/zcpt-config
 
 For the WebExtension version, the configurator is can be found in the extension's option page. The settings apply after you click `Apply`.
 
+> ![NOTE]
+> Make sure you're making the configs as `Booleans` and not as `Strings`
+
 ## Context menus
 In `about:config`, if you want native (Windows) context menus, you can create:
 | Config Name | Result | Image |
