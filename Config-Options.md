@@ -3,7 +3,7 @@ An interactive configurator is available at https://zapsnh.github.io/zcpt-config
 For the WebExtension version, the configurator is can be found in the extension's option page. The settings apply after you click `Apply`.
 
 > [!NOTE]
-> Make sure you're creating these configs as `Boolean` and not `String`
+> Make sure you're creating these configs as a `Boolean` and not as a `String`
 
 ## Context menus
 In `about:config`, if you want native (Windows) context menus, you can create:
@@ -91,11 +91,21 @@ In `about:config`, you can revert the all tabs button behavior with:
 
 | Config Name | Result | Image |
 |-|:-:|:-:|
-| `uc.revert-all-tabs-behavior` | Only show the all tabs button when the tab bar is overflowing just like pre-Photon/early-Proton | ![uc revert-all-tabs-behavior](https://github.com/zapSNH/zapsCoolPhotonTheme/assets/134786889/b138f17c-ff00-42aa-a207-ac1eb3c31efa) |
+| `uc.revert-all-tabs-behavior` | Only shows the all tabs button when the tab bar is overflowing just like pre-Photon/early-Proton | ![uc revert-all-tabs-behavior](https://github.com/zapSNH/zapsCoolPhotonTheme/assets/134786889/b138f17c-ff00-42aa-a207-ac1eb3c31efa) |
 
 ## Always show tab close button
 In `about:config`, you can always show the tab close button with:
 
 | Config Name | Result | Image |
 |-|:-:|:-:|
-| `uc.always-show-close-button` | Always show the tab close button even when the tabs are small. | ![image](https://github.com/zapSNH/zapsCoolPhotonTheme/assets/134786889/36c28d31-939a-49b4-9bcc-3adc5f2277c5) |
+| `uc.always-show-close-button` | Always shows the tab close button even when the tabs are small. | ![image](https://github.com/zapSNH/zapsCoolPhotonTheme/assets/134786889/36c28d31-939a-49b4-9bcc-3adc5f2277c5) |
+
+## Firefox quantum logos
+In `about:config`, you can swap the current Firefox logos with the older ones with:
+
+| Config Name | Result | Image |
+|-|:-:|:-:|
+| `uc.logo.quantum` | Pre-Firefox 70 quantum logos everywhere. | ![image](https://github.com/user-attachments/assets/0534f386-4239-4541-8cef-a83b821c9938) |
+| `uc.logo.quantum.beta` | Uses the beta quantum logos. (requires `uc.logo.quantum`) | ![image](https://github.com/user-attachments/assets/2d632f87-663d-4e4e-9bc0-6cfcf7fb1eac) |
+| `uc.logo.quantum.dev` | Uses the developer edition quantum logos. (requires `uc.logo.quantum`) | ![image](https://github.com/user-attachments/assets/ee9ee776-d3da-40a7-a44d-92229dd9bf3d) |
+| `uc.logo.quantum.nightly` | Uses the nightly quantum logos. (requires `uc.logo.quantum`) | ![image](https://github.com/user-attachments/assets/fccfe71e-1c77-44f4-bc24-bd408f588045) |
