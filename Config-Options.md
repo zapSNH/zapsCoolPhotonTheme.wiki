@@ -109,3 +109,10 @@ In `about:config`, you can swap the current Firefox logos with the older ones wi
 | `uc.logo.quantum.beta` | Uses the beta quantum logos. (requires `uc.logo.quantum`) | ![image](https://github.com/user-attachments/assets/2d632f87-663d-4e4e-9bc0-6cfcf7fb1eac) |
 | `uc.logo.quantum.dev` | Uses the developer edition quantum logos. (requires `uc.logo.quantum`) | ![image](https://github.com/user-attachments/assets/ee9ee776-d3da-40a7-a44d-92229dd9bf3d) |
 | `uc.logo.quantum.nightly` | Uses the nightly quantum logos. (requires `uc.logo.quantum`) | ![image](https://github.com/user-attachments/assets/fccfe71e-1c77-44f4-bc24-bd408f588045) |
+
+## Toolbar transparency 
+In `about:config`, you can enable toolbar transparency effects with:
+
+| Config Name | Result | Image |
+|-|:-:|:-:|
+| `uc.toolbar.transparency` | Makes the toolbar transparent to allow transparency effects such as Mica or Acrylic.<br>(effects can be configured using programs such as MicaForEveryone). | ![image](https://github.com/user-attachments/assets/b8c3576e-4636-4ee2-9ef4-010f941c7472) |
