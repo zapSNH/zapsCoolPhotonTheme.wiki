@@ -110,9 +110,19 @@ In `about:config`, you can swap the current Firefox logos with the older ones wi
 | `uc.logo.quantum.dev` | Uses the developer edition quantum logos. (requires `uc.logo.quantum`) | ![image](https://github.com/user-attachments/assets/ee9ee776-d3da-40a7-a44d-92229dd9bf3d) |
 | `uc.logo.quantum.nightly` | Uses the nightly quantum logos. (requires `uc.logo.quantum`) | ![image](https://github.com/user-attachments/assets/fccfe71e-1c77-44f4-bc24-bd408f588045) |
 
-## Toolbar transparency 
+## Toolbar Transparency 
 In `about:config`, you can enable toolbar transparency effects with:
 
 | Config Name | Result | Image |
 |-|:-:|:-:|
 | `uc.toolbar.transparency` | Makes the toolbar transparent to allow transparency effects such as Mica or Acrylic.<br>(effects can be configured using programs such as MicaForEveryone). | ![image](https://github.com/user-attachments/assets/b8c3576e-4636-4ee2-9ef4-010f941c7472) |
+
+## Menu Transparency
+In `about:config`, you can enable menu transparency effects with:
+
+| Config Name | Result | Image |
+|-|:-:|:-:|
+| `uc.popups.transparent` | Transparent menus for Windows 11 and macOS (untested). | ![image](https://github.com/user-attachments/assets/52e97be7-cd43-45eb-885c-fe0d844d2dc1) |
+
+#### Notes
+- Set `widget.windows.mica.popups` to to if you're using Windows 11.
