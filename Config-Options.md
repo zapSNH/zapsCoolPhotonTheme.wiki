@@ -125,4 +125,4 @@ In `about:config`, you can enable menu transparency effects with:
 | `uc.popups.transparent` | Transparent menus for Windows 11 and macOS (untested). | ![image](https://github.com/user-attachments/assets/52e97be7-cd43-45eb-885c-fe0d844d2dc1) |
 
 #### Notes
-- Set `widget.windows.mica.popups` to to if you're using Windows 11.
+- Set `widget.windows.mica.popups` to 2 if you're using Windows 11.
