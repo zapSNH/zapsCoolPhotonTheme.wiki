@@ -126,9 +126,16 @@ In `about:config`, you can enable menu transparency effects with:
 
 #### Notes
 - Set `widget.windows.mica.popups` to 2 if you're using Windows 11.
+
 ## Popup Fading
 In `about:config`, you can disable menu fading effects with:
 
 | Config Name | Result | Image |
 |-|:-:|:-:|
 | `uc.popups.disable-transition` | No popup fading | n/a |
+## Force disable accent color on titlebar with system themes
+In `about:config`, you can disable disable accent color on titlebar with system themes with:
+
+| Config Name | Result | Image |
+|-|:-:|:-:|
+| `uc.toolbar.force-disable-accent-color` | Force disables toolbar accent coloring on system themes. | n/a |
