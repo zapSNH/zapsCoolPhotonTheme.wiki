@@ -55,6 +55,7 @@ In `about:config`, you can turn on bottom tabs with:
 |-|:-:|:-:|
 | `uc.bottom-tabs` | Bottom Tabs | ![bottombook](https://github.com/zapSNH/zapsCoolPhotonTheme/assets/134786889/6071b70b-2ca0-4d10-89a5-c532f24f189c) |
 | `uc.bottom-tabs.bookmark-on-top` | Bottom Tabs with bookmarks on top | ![topbook](https://github.com/zapSNH/zapsCoolPhotonTheme/assets/134786889/f1f72e70-c736-4ad6-a6f9-9c9b3177187c) |
+| `uc.bottom-tabs.no-indent` | No indent with bottom tabs | n/a |
 
 #### Notes
 - Using `uc.reduced-megabar` or `uc.no-megabar` is recommended.
